@@ -1,11 +1,12 @@
 # Kazentic Desktop
 
-Your workspace, conversations, people and time tracking in one desktop app.
+Projects, conversations, people and time tracking in one desktop app.
 
-[**Download Kazentic Desktop 1.1.5 — Early Access**](https://github.com/DeepchainLabs/kazentic/releases/tag/v1.1.5)
+[**Download Kazentic Desktop 1.1.6 — Early Access**](https://github.com/DeepchainLabs/kazentic/releases/tag/v1.1.6)
 
 ## Work together from your desktop
 
+- **Projects:** browse configured project views, manage supported tasks and settings, and explore Overview, List, Board, Activity, Gantt, Workload, Timeline, Dashboard, Calendar, Table and People. The redesigned People view combines workload, assigned tasks, a compact member directory and collaboration insights.
 - **Time Tracker and activity:** track task time, take breaks, review entries, submissions and reports. Device Tracking measures eligible activity separately from task time and can record while Kazentic runs in the background.
 - **Chat and notifications:** direct conversations, channels, threads, mentions, attachments, locally saved drafts, a notification popup and inbox, unread badges and optional native alerts.
 - **Profile and workspace:** manage supported personal information, preferences and account security, switch workspaces, browse Members and your Teams, and use permitted Workspace Settings.
@@ -19,13 +20,13 @@ Use your existing Kazentic account. Available modules, data and actions depend o
 
 | Platform | Version | Packages |
 | --- | --- | --- |
-| Windows x64 | **1.1.5** | [EXE installer](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.5/Kazentic_1.1.5_windows-x86_64-nsis.exe) · [MSI installer](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.5/Kazentic_1.1.5_windows-x86_64-msi.msi) |
-| macOS — Apple Silicon | **1.1.5** | [DMG — local test build](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.5/Kazentic_1.1.5_aarch64_LOCAL-TEST.dmg) |
-| macOS — Intel | **1.1.5** | [DMG — local test build](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.5/Kazentic_1.1.5_x86_64_LOCAL-TEST.dmg) |
-| Linux x64 | **1.1.5** | [AppImage](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.5/Kazentic_1.1.5_linux-x86_64-appimage.AppImage) |
-| Ubuntu / Debian amd64 | **1.1.5** | [DEB package](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.5/Kazentic_1.1.5_linux-x86_64-deb.deb) |
+| Windows x64 | **1.1.6** | [EXE installer](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.6/Kazentic_1.1.6_windows-x86_64-nsis.exe) · [MSI installer](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.6/Kazentic_1.1.6_windows-x86_64-msi.msi) |
+| macOS — Apple Silicon | **1.1.6** | [DMG — local test build](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.6/Kazentic_1.1.6_aarch64_LOCAL-TEST.dmg) |
+| macOS — Intel | **1.1.6** | [DMG — local test build](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.6/Kazentic_1.1.6_x86_64_LOCAL-TEST.dmg) |
+| Linux x64 | **1.1.6** | [AppImage](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.6/Kazentic_1.1.6_linux-x86_64-appimage.AppImage) |
+| Ubuntu / Debian amd64 | **1.1.6** | [DEB package](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.6/Kazentic_1.1.6_linux-x86_64-deb.deb) |
 
-Read the [release notes and installation guidance](https://github.com/DeepchainLabs/kazentic/releases/tag/v1.1.5) before installing. [SHA-256 checksums](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.5/SHA256SUMS) and build provenance accompany the release.
+Read the [release notes and installation guidance](https://github.com/DeepchainLabs/kazentic/releases/tag/v1.1.6) before installing. [SHA-256 checksums](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.6/SHA256SUMS) and build provenance accompany the release.
 
 ## Early Access
 
