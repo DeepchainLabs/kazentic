@@ -2,11 +2,12 @@
 
 Projects, conversations, people and time tracking in one desktop app.
 
-[**Download Kazentic Desktop 1.1.7 — Early Access**](https://github.com/DeepchainLabs/kazentic/releases/tag/v1.1.7)
+[**Download Kazentic Desktop 1.1.8 — Early Access**](https://github.com/DeepchainLabs/kazentic/releases/tag/v1.1.8)
 
 ## Work together from your desktop
 
 - **Projects:** browse projects in List or Card view, manage supported tasks and settings, and explore configured Overview, List, Board, Activity, Gantt, Workload, Timeline, Dashboard, Calendar, Table and People views.
+- **Sprints:** plan project work with a workspace hub, reusable templates, Sprint details, Board and List views, Planning, completion and supported progress reports.
 - **Time Tracker and activity:** track task time, take breaks, and review entries, submissions and reports. Device Tracking measures eligible activity separately from task time and can record while Kazentic runs in the background.
 - **Chat and notifications:** direct conversations, channels, threads, mentions, attachments, locally saved text drafts, a notification popup and inbox, unread badges and optional desktop alerts.
 - **People and workspace:** manage supported personal information and preferences, switch workspaces, browse Members and your Teams, and use permitted Workspace Settings.
@@ -20,13 +21,13 @@ Use your existing Kazentic account. Available modules and actions depend on work
 
 | Platform              | Version   | Packages                                                                                                                                                                                                                                               |
 | --------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Windows x64           | **1.1.7** | [EXE installer](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.7/Kazentic_1.1.7_windows-x86_64-nsis.exe) · [MSI installer](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.7/Kazentic_1.1.7_windows-x86_64-msi.msi) |
-| macOS — Apple Silicon | **1.1.7** | [DMG — local test build](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.7/Kazentic_1.1.7_aarch64_LOCAL-TEST.dmg)                                                                                                                     |
-| macOS — Intel         | **1.1.7** | [DMG — local test build](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.7/Kazentic_1.1.7_x86_64_LOCAL-TEST.dmg)                                                                                                                      |
-| Linux x64             | **1.1.7** | [AppImage](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.7/Kazentic_1.1.7_linux-x86_64-appimage.AppImage)                                                                                                                           |
-| Ubuntu / Debian amd64 | **1.1.7** | [DEB package](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.7/Kazentic_1.1.7_linux-x86_64-deb.deb)                                                                                                                                  |
+| Windows x64           | **1.1.8** | [EXE installer](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.8/Kazentic_1.1.8_windows-x86_64-nsis.exe) · [MSI installer](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.8/Kazentic_1.1.8_windows-x86_64-msi.msi) |
+| macOS — Apple Silicon | **1.1.8** | [DMG — local test build](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.8/Kazentic_1.1.8_aarch64_LOCAL-TEST.dmg)                                                                                                                     |
+| macOS — Intel         | **1.1.8** | [DMG — local test build](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.8/Kazentic_1.1.8_x86_64_LOCAL-TEST.dmg)                                                                                                                      |
+| Linux x64             | **1.1.8** | [AppImage](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.8/Kazentic_1.1.8_linux-x86_64-appimage.AppImage)                                                                                                                           |
+| Ubuntu / Debian amd64 | **1.1.8** | [DEB package](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.8/Kazentic_1.1.8_linux-x86_64-deb.deb)                                                                                                                                  |
 
-Version 1.1.7 adds persisted Projects List/Card switching, clearer project metadata, aligned search icons, consistent form dropdown heights and Project Settings loading and spacing fixes. Read the [release notes and installation guidance](https://github.com/DeepchainLabs/kazentic/releases/tag/v1.1.7) before installing. [SHA-256 checksums](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.7/SHA256SUMS) and build provenance accompany the release.
+Version 1.1.8 adds Sprint planning and reporting through Milestone 8, with compact Planning rows, improved menus and loading states, clearer report charts and attachment-only retry after a task is created. It also includes the latest Chat Home icon and category visibility fixes. Read the [release notes and installation guidance](https://github.com/DeepchainLabs/kazentic/releases/tag/v1.1.8) before installing. [SHA-256 checksums](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.8/SHA256SUMS) and build provenance accompany the release.
 
 ## Early Access
 
