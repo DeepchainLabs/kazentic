@@ -1,33 +1,32 @@
 # Kazentic Desktop
 
-Take notes, manage projects, chat with your team and track time in one place.
+Track sales from lead to deal, review your work in Analytics and manage projects, conversations and time in one desktop app.
 
-[**Kazentic Desktop 1.1.10 · Early Access**](https://github.com/DeepchainLabs/kazentic/releases/tag/v1.1.10)
+[**Kazentic Desktop 1.1.11 · Early Access**](https://github.com/DeepchainLabs/kazentic/releases/tag/v1.1.11)
 
 ## Downloads
 
 | Platform | Installer |
 | --- | --- |
-| macOS · Apple Silicon | [DMG · LOCAL-TEST](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.10/Kazentic_1.1.10_aarch64_LOCAL-TEST.dmg) |
-| macOS · Intel | [DMG · LOCAL-TEST](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.10/Kazentic_1.1.10_x86_64_LOCAL-TEST.dmg) |
-| Windows x64 | [EXE installer](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.10/Kazentic_1.1.10_windows-x86_64-nsis.exe) |
-| Windows x64 | [MSI installer](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.10/Kazentic_1.1.10_windows-x86_64-msi.msi) |
-| Linux x64 | [AppImage](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.10/Kazentic_1.1.10_linux-x86_64-appimage.AppImage) |
-| Ubuntu or Debian amd64 | [DEB package](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.10/Kazentic_1.1.10_linux-x86_64-deb.deb) |
+| macOS · Apple Silicon | [DMG · LOCAL-TEST](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.11/Kazentic_1.1.11_aarch64_LOCAL-TEST.dmg) |
+| macOS · Intel | [DMG · LOCAL-TEST](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.11/Kazentic_1.1.11_x86_64_LOCAL-TEST.dmg) |
+| Windows x64 | [EXE installer](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.11/Kazentic_1.1.11_windows-x86_64-nsis.exe) |
+| Linux x64 | [AppImage](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.11/Kazentic_1.1.11_linux-x86_64-appimage.AppImage) |
+| Ubuntu or Debian amd64 | [DEB package](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.11/Kazentic_1.1.11_linux-x86_64-deb.deb) |
 
-[SHA-256 checksums](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.10/SHA256SUMS) · [Build and verification details](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.10/BUILD-INFO.json)
+[SHA-256 checksums](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.11/SHA256SUMS) · [Build and verification details](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.11/BUILD-INFO.json)
 
-## What’s new in 1.1.10
+## What’s new in 1.1.11
 
-Open **Work → Notes** to capture an idea, plan a meeting or turn a checklist into a project task. Access depends on your workspace permissions.
+**CRM** brings leads, deals, people and companies together. Switch between Board and List, save filtered views and follow activity from the record. Convert leads to deals, link projects and export a view as CSV.
 
-- Start with a template or a blank note. Add headings, checklists, links and images from Files. Write in the side panel or expand to a full page.
-- Switch between cards and a list. Pin notes, filter by owner or type, and restore trashed notes within 30 days.
-- New notes are private. Choose **Protected** to share a read-only note with selected people. Choosing a team adds its current members. Review the recipients again if team membership changes. Images keep their own Files permissions.
-- Convert a note to a project task and optionally include unchecked items as subtasks. Project members can see the task content. The original note keeps its sharing settings.
+**Analytics** replaces the workspace Dashboard. Open Today to see tasks and tracked time, or use Needs you to review items that need your attention. Customize the board with project, capacity and trend cards. The Dashboard inside Projects stays in place.
+
+Available cards, records and actions depend on your workspace permissions and connected services.
 
 ## Other desktop features
 
+- **Notes** supports templates, checklists, images from Files and turning a checklist item into a project task.
 - **Docs** lets you create and edit documents and pages, organize content with pins and stars, comment, and manage access.
 - **Forms** includes a form and quiz builder, previews, publishing, response summaries, individual grading and CSV export.
 - **Calendar** brings events, task dates and team availability together. You can manage events and log time from the calendar.
@@ -44,16 +43,18 @@ Use your existing Kazentic account. Features depend on workspace type, permissio
 
 ## Updating an existing installation
 
-Automatic updates are not enabled for this Early Access release. Install the matching package manually. Keep the same installer format on Windows.
+This Early Access release uses manual installation. Choose the package for your system from the table above.
 
-1. Save edits and chat drafts. Wait for sends and uploads to finish.
+1. Save any edits and wait for messages and uploads to finish.
 2. Quit Kazentic from its menu. Closing the window can leave it running in the tray. Device activity recording pauses while the app is closed.
-3. Install over your current copy. Keep saved credentials and application data in place. Reopen Kazentic and check your workspace, drafts, timer and tracking status.
+3. Install over the existing copy. Keep the app data and saved credentials. Reopen Kazentic and check your workspace, chat drafts, timer and tracking status.
 
-**macOS** builds use a local test certificate and lack Apple Developer ID signing and notarization. macOS may ask you to authorize access to your saved session again. Enter your Mac password only in the system Keychain dialog.
+**macOS** uses Kazentic’s local test signing identity. The builds lack Developer ID signing and Apple notarization. macOS may request Keychain access again.
 
-**Windows** installers lack Authenticode signatures. System security settings may restrict installation.
+**Windows** has an x64 EXE installer for new installations and existing EXE installations. If you used an MSI, wait for a matching MSI before upgrading. The EXE lacks Authenticode signing. It was cross-compiled and its contents were verified. Launch on Windows remains untested.
 
-Regression tests cover login, chat draft storage and activity tracking. A signed-in upgrade has yet to be verified on every platform and installer format.
+**Linux and Ubuntu** offer an x64 AppImage and an amd64 DEB. The detached signatures for the EXE, AppImage and DEB were checked against Kazentic’s updater key and version 1.1.11.
+
+Regression tests cover login, draft storage and activity tracking. Signed-in upgrades have not been tested on every platform.
 
 GitHub’s source archives contain the public README. Choose an installer above to run Kazentic.
