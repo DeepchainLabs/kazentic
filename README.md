@@ -2,28 +2,29 @@
 
 Manage projects, conversations, time and customer relationships in one desktop app.
 
-[**Kazentic Desktop 1.1.12 · Early Access**](https://github.com/DeepchainLabs/kazentic/releases/tag/v1.1.12)
+[**Kazentic Desktop 1.1.13 · Early Access**](https://github.com/DeepchainLabs/kazentic/releases/tag/v1.1.13)
 
 ## Downloads
 
 | Platform | Installer |
 | --- | --- |
-| macOS · Apple Silicon | [DMG · LOCAL-TEST](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.12/Kazentic_1.1.12_aarch64_LOCAL-TEST.dmg) |
-| macOS · Intel | [DMG · LOCAL-TEST](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.12/Kazentic_1.1.12_x86_64_LOCAL-TEST.dmg) |
-| Windows x64 | [EXE installer](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.12/Kazentic_1.1.12_windows-x86_64-nsis.exe) |
-| Linux x64 | [AppImage](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.12/Kazentic_1.1.12_linux-x86_64-appimage.AppImage) |
-| Ubuntu or Debian amd64 | [DEB package](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.12/Kazentic_1.1.12_linux-x86_64-deb.deb) |
+| macOS · Apple Silicon | [DMG · LOCAL-TEST](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.13/Kazentic_1.1.13_aarch64_LOCAL-TEST.dmg) |
+| macOS · Intel | [DMG · LOCAL-TEST](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.13/Kazentic_1.1.13_x86_64_LOCAL-TEST.dmg) |
+| Windows x64 | [EXE installer](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.13/Kazentic_1.1.13_windows-x86_64-nsis.exe) |
+| Linux x64 | [AppImage](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.13/Kazentic_1.1.13_linux-x86_64-appimage.AppImage) |
+| Ubuntu or Debian amd64 | [DEB package](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.13/Kazentic_1.1.13_linux-x86_64-deb.deb) |
 
-[SHA-256 checksums](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.12/SHA256SUMS) · [Build and verification details](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.12/BUILD-INFO.json)
+[SHA-256 checksums](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.13/SHA256SUMS) · [Build and verification details](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.13/BUILD-INFO.json)
 
-## What’s new in 1.1.12
+## What’s new in 1.1.13
 
-- **Time Tracker** now keeps grouped task pages separate when you choose **Load more**. If a request fails, you can retry without resetting the task list.
-- **My Tasks**, the timer picker, manual time entry, Analytics and Calendar use the same task search API. Searches keep special characters and multilingual text intact.
-- **Analytics** shows when the next scheduled event starts. **CRM** includes layout and hover refinements.
-- The desktop app now uses GET for 46 read operations across work, documents, files, people and billing. Creating or editing records, recording time and saving drafts keep their existing behavior.
+- **My Tasks and Calendar** load tasks correctly when a filter includes multiple statuses. This also fixes the default My Tasks list and the Calendar’s **My tasks due** view.
+- **Leaves, Analytics and CRM** keep all selected values when filtering leave requests, approval cards and leads.
+- **Notes** supports date ranges such as **Last modified → This month**. Choose **Load more** to check additional notes in large collections.
+- **Files** shows workspace information when you open Details at the top level without selecting an item.
+- **Members** shows an accurate guest count, including zero when there are no guests.
 
-**Compatibility** · Your server needs the new GET routes. Check with your workspace administrator before upgrading if you are unsure. This Early Access build was tested against the API contract in isolation. A signed-in production upgrade is still unverified.
+The desktop app uses 46 migrated GET routes. Your server needs to support these routes. This update keeps the same app identifier and storage for sign-in, chat drafts and activity tracking.
 
 ## Desktop features
 
@@ -48,11 +49,11 @@ This release requires manual installation. Choose the installer for your system 
 
 1. Save edits and let pending messages and uploads finish.
 2. Quit Kazentic from its menu. Closing the window can leave the app running in the tray. Device activity recording pauses while the app is closed.
-3. Install over your current copy, keeping app data and saved credentials. Reopen Kazentic and check your workspace, chat drafts, timer and tracking status.
+3. Install over your current copy. Keep app data and saved credentials. Reopen Kazentic and check your workspace, chat drafts, timer and tracking status.
 
-**macOS** · Both DMGs use Kazentic’s local test identity. They lack Apple Developer ID signing and notarization. macOS may ask for Keychain access again.
+**macOS** · Both LOCAL-TEST disk images use Kazentic’s local signing identity. They lack Apple Developer ID signing and notarization. macOS may ask for Keychain access again.
 
-**Windows** · Use the x64 EXE for a new installation or an upgrade from an EXE. If you used an MSI, wait for a matching MSI before upgrading. The EXE lacks Authenticode signing. Its contents were verified after cross-compilation. Windows startup remains untested.
+**Windows** · Use the x64 EXE for a new installation or an upgrade from an EXE. If you used an MSI, wait for a matching MSI before upgrading. The EXE lacks Authenticode signing. We verified the cross-compiled installer and its contents. Installation and startup on Windows remain untested.
 
 **Linux and Ubuntu** · Choose the x64 AppImage or the amd64 DEB. Both packages were launched in an isolated Ubuntu 22.04 environment.
 
