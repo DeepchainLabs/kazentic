@@ -2,27 +2,27 @@
 
 Manage projects, conversations, time and customer relationships in one desktop app.
 
-[**Kazentic Desktop 1.1.15 · Early Access**](https://github.com/DeepchainLabs/kazentic/releases/tag/v1.1.15)
+[**Kazentic Desktop 1.1.16 · Early Access**](https://github.com/DeepchainLabs/kazentic/releases/tag/v1.1.16)
 
 ## Downloads
 
 | Platform | Installer |
 | --- | --- |
-| macOS · Apple Silicon | [DMG · LOCAL-TEST](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.15/Kazentic_1.1.15_aarch64_LOCAL-TEST.dmg) |
-| macOS · Intel | [DMG · LOCAL-TEST](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.15/Kazentic_1.1.15_x86_64_LOCAL-TEST.dmg) |
-| Windows x64 | [EXE installer](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.15/Kazentic_1.1.15_windows-x86_64-nsis.exe) |
-| Linux x64 | [AppImage](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.15/Kazentic_1.1.15_linux-x86_64-appimage.AppImage) |
-| Ubuntu or Debian amd64 | [DEB package](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.15/Kazentic_1.1.15_linux-x86_64-deb.deb) |
+| macOS · Apple Silicon | [DMG · LOCAL-TEST](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.16/Kazentic_1.1.16_aarch64_LOCAL-TEST.dmg) |
+| macOS · Intel | [DMG · LOCAL-TEST](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.16/Kazentic_1.1.16_x86_64_LOCAL-TEST.dmg) |
+| Windows x64 | [EXE installer](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.16/Kazentic_1.1.16_windows-x86_64-nsis.exe) |
+| Linux x64 | [AppImage](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.16/Kazentic_1.1.16_linux-x86_64-appimage.AppImage) |
+| Ubuntu or Debian amd64 | [DEB package](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.16/Kazentic_1.1.16_linux-x86_64-deb.deb) |
 
-[SHA-256 checksums](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.15/SHA256SUMS) · [Build and verification details](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.15/BUILD-INFO.json)
+[SHA-256 checksums](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.16/SHA256SUMS) · [Build and verification details](https://github.com/DeepchainLabs/kazentic/releases/download/v1.1.16/BUILD-INFO.json)
 
-## What’s new in 1.1.15
+## What’s new in 1.1.16
 
-- **Missing channels are back.** When someone gives you access to a private channel inside a private category, Chat now shows the category name and the channels you can open.
-- **Find and open channels.** Search includes accessible channels inside collapsed categories. Direct links open the right conversation.
-- **Permissions stay in place.** Read-only channels stay read-only. A channel invitation alone does not grant access to other channels or category settings.
+- **Analytics opens first.** See your day, tasks and time after signing in, reopening Kazentic or switching workspaces. If you left Analytics open, Kazentic can restore its saved filters.
+- **Chat links open the conversation.** Following a Chat notification takes you directly to the message. Reopening Kazentic normally won’t repeat a previous timer action.
+- **Chat stays up to date with fewer reloads.** Kazentic counts new channel messages locally and avoids unnecessary refreshes while Chat is idle.
 
-This update keeps the same storage for saved sessions, chat drafts and activity tracking.
+This update keeps the existing storage for saved sessions, chat drafts and activity tracking.
 
 ## Desktop features
 
